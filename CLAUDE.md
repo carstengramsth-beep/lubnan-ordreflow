@@ -4,6 +4,12 @@
 - Brugeren har en hjerneskade. Brug korte sætninger og enkle ord.
 - Forklar ét trin ad gangen. Undgå tekniske ord (fx GitHub-ord) eller forklar dem kort.
 - Bed ikke brugeren om at gøre ting i GitHub, med mindre det er helt nødvendigt.
+- Carsten kan ikke huske detaljer fra gang til gang. Giv ALTID en direkte genvej,
+  når du beder ham gøre noget eller finde noget:
+  - Et klikbart link til mailen, filen eller mappen, eller
+  - En Windows+R-sti, han kan kopiere (fx `%OneDriveCommercial%\Kontakt-program`).
+- Gentag de vigtigste oplysninger (navn, nummer, frist) i svaret.
+  Henvis ikke bare til "det, vi talte om før".
 
 # Fast aftale om fakturaer i Outlook (Carsten)
 
