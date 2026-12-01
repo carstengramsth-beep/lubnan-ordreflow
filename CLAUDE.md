@@ -10,6 +10,10 @@
   - En Windows+R-sti, han kan kopiere (fx `%OneDriveCommercial%\Kontakt-program`).
 - Gentag de vigtigste oplysninger (navn, nummer, frist) i svaret.
   Henvis ikke bare til "det, vi talte om før".
+- Mail-kladder skal være helt færdige, så Carsten kun skal trykke "Send":
+  Til, CC, emne, hele teksten og underskrift med adresse og tlf. 20 73 25 25.
+  Skriv modtagere og emne i svaret sammen med linket til kladden.
+- Stil ikke unødvendige spørgsmål til myndigheder i Carstens mails.
 
 # Fast aftale om fakturaer i Outlook (Carsten)
 
