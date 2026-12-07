@@ -20,7 +20,8 @@
 # Fast aftale om projekter og tråde (Carsten)
 
 - Hver gang Carsten kommer med et nyt spørgsmål eller en ny opgave, skal Claude spørge: **"Hvilket projekt hører denne opgave til?"**
-- Claude foreslår et projekt, og Carsten og Claude bliver enige, før arbejdet går i gang.
+- Claude giver ALTID et konkret forslag, især når Claude er i tvivl. Skriv det kort, fx: **"Denne nye tråd: mit forslag er, at den hører til Paritas Kolding."**
+- Carsten siger ja eller nej. Så er vi enige, og arbejdet går i gang. Gør det let og hurtigt.
 - Alle tråde samles under projekter på siden **"Mine projekter"**: https://claude.ai/artifact/RKGGL6P8bXCxha14AMW4Xm
   - Klik på et projekt viser alle dets tråde. Fx projektet **FADEL / Lubnan**.
   - Nye tråde og undertråde (fx Nr. 5.1, 5.2) sættes ind under det rigtige projekt på siden.
