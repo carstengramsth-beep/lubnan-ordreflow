@@ -16,3 +16,12 @@
   - Privat: **18.5 Betalte Private regninger**
 - Claude flytter ikke fakturaer til "betalte"-mapperne, med mindre Carsten beder om det.
 - Claude kan ikke se banken og ved derfor ikke, om noget er betalt.
+
+# Fast aftale om projekter og tråde (Carsten)
+
+- Hver gang Carsten kommer med et nyt spørgsmål eller en ny opgave, skal Claude spørge: **"Hvilket projekt hører denne opgave til?"**
+- Claude foreslår et projekt, og Carsten og Claude bliver enige, før arbejdet går i gang.
+- Alle tråde samles under projekter på siden **"Mine projekter"**: https://claude.ai/artifact/RKGGL6P8bXCxha14AMW4Xm
+  - Klik på et projekt viser alle dets tråde. Fx projektet **FADEL / Lubnan**.
+  - Nye tråde og undertråde (fx Nr. 5.1, 5.2) sættes ind under det rigtige projekt på siden.
+- Undertråde laves fra projektets hovedtråd. Claude giver den nye tråd alt det vigtige med, så Carsten ikke mister overblikket.
