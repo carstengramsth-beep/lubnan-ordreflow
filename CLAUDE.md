@@ -38,3 +38,4 @@
 
 - Alle projekter bygges på samme måde: der er et hovedprojekt (en hovedtråd, fx Nr. 2,01 FADEL – DRIFTANALYSE), og til hovedprojektet er der knyttet tråde, som vi arbejder videre i.
 - Når Carsten opretter en ny tråd, så spørg altid, hvilket hovedprojekt den hører til, og læg den under det (underId).
+- Hovedprojekter og tråde dateres ALTID med oprettelsesdatoen: feltet oprettet (ÅÅÅÅ-MM-DD) på rækken, og datoen (DD.MM.ÅÅÅÅ) sidst i trådens titel.
