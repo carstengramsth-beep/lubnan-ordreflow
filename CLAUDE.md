@@ -33,3 +33,8 @@
 - Hver måned laves en ny tråd med månedens driftanalyse, fx "Driftanalyse 11. mdr. 2026". Den bygger på de faktiske tal.
 - Alle tråde om Fadels driftanalyser ligger ALTID samlet under Nr. 2,01 FADEL – DRIFTANALYSE (underId = "fadel"), både de gamle og de nye måneder.
 - Senere laves en udviklingsrapport (fx 1. halvår, 2. halvår), der sammenligner analyserne.
+
+# Grundprincip for alle projekter
+
+- Alle projekter bygges på samme måde: der er et hovedprojekt (en hovedtråd, fx Nr. 2,01 FADEL – DRIFTANALYSE), og til hovedprojektet er der knyttet tråde, som vi arbejder videre i.
+- Når Carsten opretter en ny tråd, så spørg altid, hvilket hovedprojekt den hører til, og læg den under det (underId).
