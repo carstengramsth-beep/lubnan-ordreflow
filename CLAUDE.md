@@ -30,5 +30,6 @@
 
 # Fast aftale: Fadel-driftanalyser
 
-- Alle Fadel-driftanalyser ligger ALTID som tråde under Nr. 2,01 FADEL – DRIFTANALYSE (underId = "fadel"). Én tråd pr. analyse.
+- Hver måned laves en ny tråd med månedens driftanalyse, fx "Driftanalyse 11. mdr. 2026". Den bygger på de faktiske tal.
+- Alle tråde om Fadels driftanalyser ligger ALTID samlet under Nr. 2,01 FADEL – DRIFTANALYSE (underId = "fadel"), både de gamle og de nye måneder.
 - Senere laves en udviklingsrapport (fx 1. halvår, 2. halvår), der sammenligner analyserne.
