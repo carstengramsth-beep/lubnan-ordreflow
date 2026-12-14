@@ -27,3 +27,8 @@
   3b. Står der "Under tråd: … (id: X)", så sæt feltet underId = X på den nye række. Så ligger tråden lige under den tråd på siden (fx flere Fadel-driftanalyser under Nr. 2,01).
   4. Kontrollér med get_session, at tråden kører.
   5. Bekræft: "✅ Tråden er oprettet og kontrolleret. Projektet er i gang." + link.
+
+# Fast aftale: Fadel-driftanalyser
+
+- Alle Fadel-driftanalyser ligger ALTID som tråde under Nr. 2,01 FADEL – DRIFTANALYSE (underId = "fadel"). Én tråd pr. analyse.
+- Senere laves en udviklingsrapport (fx 1. halvår, 2. halvår), der sammenligner analyserne.
