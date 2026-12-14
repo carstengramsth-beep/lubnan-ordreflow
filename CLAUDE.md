@@ -24,5 +24,6 @@
   1. Spørg kort: "Vil du oprette en tråd under projekt X – eller et nyt projekt?" (foreslå det projekt, der passer).
   2. Tjek for dubletter i genveje-databasen.
   3. Når Carsten siger ja: lav række i genveje (nr = projekt, del = næste 01–99), mappe i OneDrive under "Paritas Projektstyring – filer" (ingen punktum til sidst i navnet), og tråden med create_session (env_017w3SPp7ePPu14CX4PXNRMc). Carstens tekst lægges ord for ord i trådens første besked.
+  3b. Står der "Under tråd: … (id: X)", så sæt feltet underId = X på den nye række. Så ligger tråden lige under den tråd på siden (fx flere Fadel-driftanalyser under Nr. 2,01).
   4. Kontrollér med get_session, at tråden kører.
   5. Bekræft: "✅ Tråden er oprettet og kontrolleret. Projektet er i gang." + link.
