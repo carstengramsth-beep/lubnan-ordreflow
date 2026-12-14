@@ -16,3 +16,13 @@
   - Privat: **18.5 Betalte Private regninger**
 - Claude flytter ikke fakturaer til "betalte"-mapperne, med mindre Carsten beder om det.
 - Claude kan ikke se banken og ved derfor ikke, om noget er betalt.
+
+# Fast aftale: Opret tråd (Paritas Projektstyring)
+
+- Siden Paritas Projektstyring laver IKKE selv tråde (det fejlede hver gang). Knappen "Opret tråd" kopierer en tekst, der starter med "OPRET TRÅD", og Carsten sætter den ind i den faste tråd (Nr. 1,01).
+- Når Claude får en "OPRET TRÅD"-tekst (eller Carsten beder om en ny tråd):
+  1. Spørg kort: "Vil du oprette en tråd under projekt X – eller et nyt projekt?" (foreslå det projekt, der passer).
+  2. Tjek for dubletter i genveje-databasen.
+  3. Når Carsten siger ja: lav række i genveje (nr = projekt, del = næste 01–99), mappe i OneDrive under "Paritas Projektstyring – filer" (ingen punktum til sidst i navnet), og tråden med create_session (env_017w3SPp7ePPu14CX4PXNRMc). Carstens tekst lægges ord for ord i trådens første besked.
+  4. Kontrollér med get_session, at tråden kører.
+  5. Bekræft: "✅ Tråden er oprettet og kontrolleret. Projektet er i gang." + link.
