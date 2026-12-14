@@ -40,3 +40,4 @@
 - Når Carsten opretter en ny tråd, så spørg altid, hvilket hovedprojekt den hører til, og læg den under det (underId).
 - Hovedprojekter og tråde dateres ALTID med oprettelsesdatoen: feltet oprettet (ÅÅÅÅ-MM-DD) på rækken, og datoen (DD.MM.ÅÅÅÅ) sidst i trådens titel.
 - Er en sag startet et andet sted (fx ChatGPT), er oprettelsesdatoen den dag, Claude første gang arbejdede med den.
+- Har andre AI (fx ChatGPT) bidraget, lægger Carsten deres arbejde ind i projektbeskrivelsen eller i tråden. Claude bruger det som en del af sagen.
