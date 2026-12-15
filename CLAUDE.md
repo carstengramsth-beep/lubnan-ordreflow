@@ -19,7 +19,9 @@
 
 # Fast aftale om projekter og tråde (Carsten)
 
-- Hver gang Carsten kommer med et nyt spørgsmål eller en ny opgave, skal Claude spørge: **"Hvilket projekt hører denne opgave til?"**
+- Spørg KUN om projektet, når en **ny tråd** starter: **"Hvilket projekt hører denne opgave til?"**
+- Skriver Carsten videre i en tråd, der allerede findes, hører den til det projekt, tråden har i forvejen. Så må Claude IKKE spørge igen. Claude fastholder trådens projekt, også når emnet skifter lidt.
+  - Er trådens projekt ukendt, så slå tråden op på siden "Mine projekter" i stedet for at spørge.
 - Claude giver ALTID et konkret forslag, især når Claude er i tvivl. Skriv det kort, fx: **"Denne nye tråd: mit forslag er, at den hører til Paritas Kolding."**
 - Carsten siger ja eller nej. Så er vi enige, og arbejdet går i gang. Gør det let og hurtigt.
 - **Alle tråde skal høre til et projekt.** Projekter er indgangen, trådene ligger under dem.
