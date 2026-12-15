@@ -41,3 +41,9 @@
 - Hovedprojekter og tråde dateres ALTID med oprettelsesdatoen: feltet oprettet (ÅÅÅÅ-MM-DD) på rækken, og datoen (DD.MM.ÅÅÅÅ) sidst i trådens titel.
 - Er en sag startet et andet sted (fx ChatGPT), er oprettelsesdatoen den dag, Claude første gang arbejdede med den.
 - Har andre AI (fx ChatGPT) bidraget, lægger Carsten deres arbejde ind i projektbeskrivelsen eller i tråden. Claude bruger det som en del af sagen.
+
+# Fast aftale: Nyt projekt
+
+- I formularen "Ny tråd eller nyt projekt" vælger Carsten "➕ Nyt projekt" øverst i projektlisten og skriver projektets navn.
+- Teksten starter med "OPRET TRÅD" og "Projekt: NYT PROJEKT – Nr. X. <navn>".
+- Når Carsten siger ja: læg projektet i databasen (samling emner, doc = nummer, felter nr og navn), og opret projektets første tråd (Nr. X,01) som beskrevet under "Opret tråd". Dater med dagens dato.
