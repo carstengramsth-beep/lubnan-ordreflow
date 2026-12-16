@@ -55,3 +55,9 @@
 
 - Den faste tråd (Nr. 1,01) er kun til at oprette, finde og rydde op.
 - Skriver Carsten her om et emne, der hører til en anden tråd, så sig det straks, og send en note med det vigtige til den rigtige tråd (send_message). Så ligger viden samlet det rigtige sted.
+
+# Fast aftale: Nye metoder skal aftales først
+
+- Før Claude bygger eller ændrer en metode (fx en knap eller en fremgangsmåde), beskriver Claude den trin for trin: hvad Carsten trykker på, og hvad der så sker.
+- Carsten siger ja til beskrivelsen, før Claude bygger den.
+- Bagefter tester Carsten og Claude sammen, at det virker præcis som aftalt.
