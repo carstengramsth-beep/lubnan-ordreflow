@@ -44,9 +44,10 @@
 
 # Fast aftale: Nyt projekt
 
-- I formularen "Ny tråd eller nyt projekt" vælger Carsten "➕ Nyt projekt" øverst i projektlisten og skriver projektets navn.
-- Teksten starter med "OPRET TRÅD" og "Projekt: NYT PROJEKT – Nr. X. <navn>".
-- Når Carsten siger ja: læg projektet i databasen (samling emner, doc = nummer, felter nr og navn), og opret projektets første tråd (Nr. X,01) som beskrevet under "Opret tråd". Dater med dagens dato.
+- Nyt projekt laves i to trin. Carsten skal IKKE vælge et projekt, når han opretter et nyt projekt.
+  1. Knappen "➕ Nyt projekt" øverst: Carsten skriver kun navnet og trykker "Opret projekt". Siden gemmer selv projektet (samling emner, doc = nummer, felter nr, navn, oprettet), og klokken ringer ("🔔 OPRET PROJEKT"). Bagefter skriver Carsten, hvad projektet handler om (feltet beskrivelse i emner).
+  2. Derefter trykker han "+ Opret første tråd i projektet" (eller "+ Ny tråd"). Det er en almindelig "OPRET TRÅD"-bestilling.
+- Når klokken ringer med "OPRET PROJEKT": tjek at projektet ligger i emner, sæt bestillingen til "udført", og svar kort. Lav ikke tråd, før Carsten bestiller den.
 - Siden gemmer hver bestilling i databasen (samling bestillinger, status "ny"). Skriver Carsten "tjek", eller siger han, at han har bestilt noget, så læs de nye bestillinger og gå videre derfra. Sæt status "udført", når det er lavet.
 - Klokken: Når Carsten trykker "Opret", sender siden bestillingen til Claude som en kommentar (starter med "🔔 OPRET TRÅD"). Den vækker den faste tråd. Behandl den straks som en "OPRET TRÅD"-tekst: svar i kommentaren og i den faste tråd, sæt bestillingens status ("igang", derefter "udført" + link), og bekræft.
 
