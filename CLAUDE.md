@@ -47,3 +47,4 @@
 - I formularen "Ny tråd eller nyt projekt" vælger Carsten "➕ Nyt projekt" øverst i projektlisten og skriver projektets navn.
 - Teksten starter med "OPRET TRÅD" og "Projekt: NYT PROJEKT – Nr. X. <navn>".
 - Når Carsten siger ja: læg projektet i databasen (samling emner, doc = nummer, felter nr og navn), og opret projektets første tråd (Nr. X,01) som beskrevet under "Opret tråd". Dater med dagens dato.
+- Siden gemmer hver bestilling i databasen (samling bestillinger, status "ny"). Skriver Carsten "tjek", eller siger han, at han har bestilt noget, så læs de nye bestillinger og gå videre derfra. Sæt status "udført", når det er lavet.
