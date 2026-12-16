@@ -48,3 +48,4 @@
 - Teksten starter med "OPRET TRÅD" og "Projekt: NYT PROJEKT – Nr. X. <navn>".
 - Når Carsten siger ja: læg projektet i databasen (samling emner, doc = nummer, felter nr og navn), og opret projektets første tråd (Nr. X,01) som beskrevet under "Opret tråd". Dater med dagens dato.
 - Siden gemmer hver bestilling i databasen (samling bestillinger, status "ny"). Skriver Carsten "tjek", eller siger han, at han har bestilt noget, så læs de nye bestillinger og gå videre derfra. Sæt status "udført", når det er lavet.
+- Klokken: Når Carsten trykker "Opret", sender siden bestillingen til Claude som en kommentar (starter med "🔔 OPRET TRÅD"). Den vækker den faste tråd. Behandl den straks som en "OPRET TRÅD"-tekst: svar i kommentaren og i den faste tråd, sæt bestillingens status ("igang", derefter "udført" + link), og bekræft.
