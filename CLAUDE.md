@@ -21,7 +21,7 @@
 
 - Siden Paritas Projektstyring laver IKKE selv tråde (det fejlede hver gang). Knappen "Opret tråd" kopierer en tekst, der starter med "OPRET TRÅD", og Carsten sætter den ind i den faste tråd (Nr. 1,01).
 - Når Claude får en "OPRET TRÅD"-tekst (eller Carsten beder om en ny tråd):
-  1. Spørg kort: "Vil du oprette en tråd under projekt X – eller et nyt projekt?" (foreslå det projekt, der passer).
+  1. Kommer bestillingen fra knappen (klokken), står projektet allerede i den: spørg IKKE, gå direkte videre (se "Klokken = gør det med det samme"). Skriver Carsten selv uden projekt, så spørg kort: "Vil du oprette en tråd under projekt X – eller et nyt projekt?"
   2. Tjek for dubletter i genveje-databasen.
   3. Når Carsten siger ja: lav række i genveje (nr = projekt, del = næste 01–99), mappe i OneDrive under "Paritas Projektstyring – filer" (ingen punktum til sidst i navnet), og tråden med create_session (env_017w3SPp7ePPu14CX4PXNRMc). Carstens tekst lægges ord for ord i trådens første besked.
   3b. Står der "Under tråd: … (id: X)", så sæt feltet underId = X på den nye række. Så ligger tråden lige under den tråd på siden (fx flere Fadel-driftanalyser under Nr. 2,01).
