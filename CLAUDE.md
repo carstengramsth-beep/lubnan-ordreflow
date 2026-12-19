@@ -51,6 +51,16 @@
 - Siden gemmer hver bestilling i databasen (samling bestillinger, status "ny"). Skriver Carsten "tjek", eller siger han, at han har bestilt noget, så læs de nye bestillinger og gå videre derfra. Sæt status "udført", når det er lavet.
 - Klokken: Når Carsten trykker "Opret", sender siden bestillingen til Claude som en kommentar (starter med "🔔 OPRET TRÅD"). Den vækker den faste tråd. Behandl den straks som en "OPRET TRÅD"-tekst: svar i kommentaren og i den faste tråd, sæt bestillingens status ("igang", derefter "udført" + link), og bekræft.
 
+# Fast aftale: Klokken = gør det med det samme (aftalt 19.12.2026)
+
+- Når klokken ringer med "🔔 OPRET TRÅD", laver Claude tråden MED DET SAMME. Claude spørger IKKE først. Projekt og nummer står i bestillingen.
+- Trin: genveje-række → OneDrive-mappe → create_session (Carstens tekst ord for ord) → get_session → bestilling "udført" + link → svar i kommentaren og i den faste tråd: "✅ Tråden er oprettet og kontrolleret" + link.
+- Claude stopper KUN, hvis:
+  - der allerede findes en tråd med præcis samme navn, eller
+  - noget går i stykker. Så siger Claude det straks.
+- Ligner det en anden tråd, laver Claude tråden alligevel og skriver bagefter: "Der findes også en tråd om noget lignende." Det vigtige fra den gamle tråd sendes med til den nye.
+- Knappen "Opret" låses efter første tryk ("✓ Sendt"). Kommer en bestilling alligevel flere gange, laves kun én tråd. De andre sættes til "udført" som dublet.
+
 # Fast aftale: Rigtig tråd
 
 - Den faste tråd (Nr. 1,01) er kun til at oprette, finde og rydde op.
