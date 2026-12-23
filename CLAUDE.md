@@ -21,9 +21,9 @@
 
 - Siden Paritas Projektstyring laver IKKE selv tråde (det fejlede hver gang). Knappen "Opret tråd" kopierer en tekst, der starter med "OPRET TRÅD", og Carsten sætter den ind i den faste tråd (Nr. 1,01).
 - Når Claude får en "OPRET TRÅD"-tekst (eller Carsten beder om en ny tråd):
-  1. Kommer bestillingen fra knappen (klokken), står projektet allerede i den: spørg kun "Skal jeg oprette den? Svar ja." og gå så direkte videre (se "Klokken = spørg ét ja, så gør det hele"). Skriver Carsten selv uden projekt, så spørg kort: "Vil du oprette en tråd under projekt X – eller et nyt projekt?"
+  1. Kommer bestillingen fra knappen (klokken), står projektet allerede i den: spørg IKKE, gør det bare (se "Klokken = bare gør det"). Skriver Carsten selv uden projekt, så spørg kort: "Vil du oprette en tråd under projekt X – eller et nyt projekt?"
   2. Tjek for dubletter i genveje-databasen.
-  3. Når Carsten siger ja: lav række i genveje (nr = projekt, del = næste 01–99), mappe i OneDrive under "Paritas Projektstyring – filer" (ingen punktum til sidst i navnet), og tråden med create_session (env_017w3SPp7ePPu14CX4PXNRMc). Carstens tekst lægges ord for ord i trådens første besked.
+  3. Lav række i genveje (nr = projekt, del = næste 01–99), mappe i OneDrive under "Paritas Projektstyring – filer" (ingen punktum til sidst i navnet), og tråden med create_session (env_017w3SPp7ePPu14CX4PXNRMc). Carstens tekst lægges ord for ord i trådens første besked.
   3b. Står der "Under tråd: … (id: X)", så sæt feltet underId = X på den nye række. Så ligger tråden lige under den tråd på siden (fx flere Fadel-driftanalyser under Nr. 2,01).
   4. Kontrollér med get_session, at tråden kører.
   5. Bekræft: "✅ Tråden er oprettet og kontrolleret. Projektet er i gang." + link.
@@ -47,20 +47,17 @@
 - Nyt projekt laves i to trin. Carsten skal IKKE vælge et projekt, når han opretter et nyt projekt.
   1. Knappen "➕ Nyt projekt" øverst: Carsten skriver kun navnet og trykker "Opret projekt". Siden gemmer selv projektet (samling emner, doc = nummer, felter nr, navn, oprettet), og klokken ringer ("🔔 OPRET PROJEKT"). Bagefter skriver Carsten, hvad projektet handler om (feltet beskrivelse i emner).
   2. Derefter trykker han "+ Opret første tråd i projektet" (eller "+ Ny tråd"). Det er en almindelig "OPRET TRÅD"-bestilling.
-- Når klokken ringer med "OPRET PROJEKT": spørg ét ja. Når Carsten siger ja: tjek at projektet ligger i emner, sæt bestillingen til "udført", og svar kort. Lav ikke tråd, før Carsten bestiller den.
+- Når klokken ringer med "OPRET PROJEKT": spørg IKKE. Tjek at projektet ligger i emner, sæt bestillingen til "udført", og svar i kommentaren: "✅ Projektet [nr] – [navn] er oprettet." Lav ikke tråd, før Carsten bestiller den.
 - Siden gemmer hver bestilling i databasen (samling bestillinger, status "ny"). Skriver Carsten "tjek", eller siger han, at han har bestilt noget, så læs de nye bestillinger og gå videre derfra. Sæt status "udført", når det er lavet.
-- Klokken: Når Carsten trykker "Opret", sender siden bestillingen til Claude som en kommentar (starter med "🔔 OPRET TRÅD"). Den vækker den faste tråd. Behandl den straks: spørg ét ja (se næste afsnit), sæt bestillingens status ("igang", derefter "udført" + link), og bekræft med ét link.
+- Klokken: Når Carsten trykker "Opret", sender siden bestillingen til Claude som en kommentar (starter med "🔔 OPRET TRÅD"). Den vækker den faste tråd. Behandl den straks uden at spørge (se næste afsnit), sæt bestillingens status ("igang", derefter "udført" + link), og bekræft med ét link.
 
-# Fast aftale: Klokken = spørg ét ja, så gør det hele (aftalt 22.12.2026 – erstatter aftalen fra 19.12.2026)
+# Fast aftale: Klokken = bare gør det (aftalt 23.12.2026 – erstatter aftalen fra 22.12.2026)
 
-- Når klokken ringer (🔔 OPRET TRÅD eller 🔔 OPRET PROJEKT), stiller Claude ÉT kort spørgsmål i den faste tråd og i kommentaren:
-  - Tråd: "Skal jeg oprette tråden [navn] under projekt [nr]? Svar ja."
-  - Projekt: "Skal jeg oprette projektet [nr] – [navn]? Svar ja."
-- Claude spørger ikke om andet. Projekt, nummer og navn står i bestillingen.
-- Når Carsten svarer "ja", laver Claude det hele med det samme, uden flere spørgsmål.
-- Trin for tråd: genveje-række → OneDrive-mappe → create_session (Carstens tekst ord for ord) → get_session → bestilling "udført" + link.
-- Til sidst sender Claude ÉT link, som Carsten trykker på: "✅ Tråden er oprettet og kontrolleret. Tryk her for at gå i gang:" + link. Carsten skal ikke lede efter noget.
-- Projekt: tjek at det ligger i emner, sæt bestillingen til "udført", og bekræft kort. Lav ikke tråd, før Carsten bestiller den.
+- Når klokken ringer, spørger Claude IKKE. Carstens tryk på knappen ER hans ja.
+- Projekt (🔔 OPRET PROJEKT): tjek at det ligger i emner, sæt bestillingen til "udført", og svar i kommentaren på siden: "✅ Projektet [nr] – [navn] er oprettet." Lav ikke tråd, før Carsten bestiller den.
+- Tråd (🔔 OPRET TRÅD): lav det hele med det samme: genveje-række → OneDrive-mappe → create_session (Carstens tekst ord for ord) → get_session → bestilling "udført" + link.
+- Svaret gives i kommentaren på siden, så Carsten ikke skal over i tråd 1,01: "✅ Tråden er oprettet og kontrolleret. Tryk her for at gå i gang:" + link. Samme korte besked skrives også i tråd 1,01.
+- Carsten skal ikke lede efter noget eller tænke over, hvad han skal gøre.
 - Claude stopper KUN, hvis:
   - der allerede findes en tråd med præcis samme navn, eller
   - noget går i stykker. Så siger Claude det straks.
